@@ -1,0 +1,33 @@
+services:
+  frontend:
+    build: ./ipchecker-frontend
+    ports:
+      - "8080:80"
+  totalips:
+    build: ./ipchecker-totalips
+    ports:
+      - "8081:80"
+  totalemptyips:
+    build: ./ipchecker-totalemptyips
+    ports:
+      - "8082:80"
+
+  totalvalidips:
+    build: ./ipchecker-totalvalidips
+    ports:
+      - "8083:80"
+  
+  classifyips:
+    build: ./ipchecker-ipv4vsipv6classifier
+    ports:
+      - "8084:80"
+
+  countryinfo:
+    build: ./ipchecker-countryinfo
+    ports:
+     - "8085:80"
+
+  badips:
+    build: ./ipchecker-findbadips
+    ports:
+     - "8086:80"
